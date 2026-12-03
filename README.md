@@ -8,7 +8,7 @@ My notebooks for the hands-on part of each unit. Every trained agent is pushed t
 ## Unit 1: PPO on LunarLander
 Trained a PPO agent with Stable-Baselines3 to land the lunar lander on the landing pad.
 
-- Notebook: [unit1.ipynb](unit1.ipynb)
+- Notebook: [unit1.ipynb](Reinforcement_Learning_courses/notebooks/unit1.ipynb)
 - Result: [javadian/ppo-LunarLander-v3](https://huggingface.co/javadian/ppo-LunarLander-v3)
 
 
