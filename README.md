@@ -14,7 +14,7 @@ Trained an agent to land the lunar lander on the landing pad.
 - **Packages:** Stable-Baselines3, PyTorch, Gymnasium (Box2D), huggingface_sb3
 
 - Notebook: [unit1.ipynb](Reinforcement_Learning_courses/notebooks/unit1.ipynb)
-- Result: [javadian/ppo-LunarLander-v3](https://huggingface.co/javadian/ppo-LunarLander-v3)
+- Result: [LunarLander-v3](https://huggingface.co/javadian/ppo-LunarLander-v3)
 
 
 https://github.com/user-attachments/assets/f9e76543-8ea8-4efe-b96c-979843de46f6
@@ -55,7 +55,7 @@ Trained an agent to play the Atari game Space Invaders from raw pixels.
 - **Packages:** RL Baselines3 Zoo, Stable-Baselines3, PyTorch, Gymnasium, ale-py (Arcade Learning Environment)
 
 - Notebook: [unit3.ipynb](Reinforcement_Learning_courses/notebooks/unit3.ipynb)
-- Result: [xxx/dqn-SpaceInvadersNoFrameskip-v4](https://huggingface.co/javadian/dqn-SpaceInvadersNoFrameskip-v4)
+- Result: [dqn-SpaceInvadersNoFrameskip-v4](https://huggingface.co/javadian/dqn-SpaceInvadersNoFrameskip-v4)
 
 
 
@@ -73,7 +73,7 @@ Implemented the Reinforce algorithm from scratch and tested it on two environmen
 - **Packages:** PyTorch, NumPy, Gymnasium, PyGame Learning Environment (Pixelcopter), imageio, huggingface_hub
 
 - Notebook: [unit4.ipynb](Reinforcement_Learning_courses/notebooks/unit4.ipynb)
-- Results: [CartPole-v1](https://huggingface.co/javadian/Reinforce-CartPole-v1), [Pixelcopter](https://huggingface.co/javadian/PIXELCOPTER_REPO_NAME)
+- Results: [CartPole-v1](Reinforce-CartPole-v1), [Pixelcopter](https://huggingface.co/javadian/PIXELCOPTER_REPO_NAME)
 
 https://github.com/user-attachments/assets/fde23352-2c7a-4b70-be81-6b92e2e0f478
 
