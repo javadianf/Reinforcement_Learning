@@ -10,9 +10,6 @@ Trained a PPO agent with Stable-Baselines3 to land the lunar lander on the landi
 
 - Notebook: [unit1.ipynb](unit1.ipynb)
 - Result: [javadian/ppo-LunarLander-v3](https://huggingface.co/javadian/ppo-LunarLander-v3)
-- Video: [replay.mp4](https://huggingface.co/javadian/ppo-LunarLander-v3/resolve/main/replay.mp4)
-
-VIDEO_UNIT1_LUNARLANDER
 
 
 https://github.com/user-attachments/assets/f9e76543-8ea8-4efe-b96c-979843de46f6
