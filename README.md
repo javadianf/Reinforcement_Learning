@@ -84,8 +84,9 @@ https://github.com/user-attachments/assets/fde23352-2c7a-4b70-be81-6b92e2e0f478
 - Notebook: [unit4.ipynb](Reinforcement_Learning_courses/notebooks/unit5.ipynb)
 - Results: [ppo-SnowballTarget](https://huggingface.co/javadian/ppo-SnowballTarget), [ppo-Pyramids](https://huggingface.co/javadian/ppo-Pyramids)
 
-### Unity environment
+#### Unity environment
 SnowballTarget: https://huggingface.co/spaces/ThomasSimonini/ML-Agents-SnowballTarget
+
 Pyramids: https://huggingface.co/spaces/unity/ML-Agents-Pyramids
 
 
